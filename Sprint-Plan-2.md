@@ -1,4 +1,4 @@
-# Minutes in meetings: 120
+# Minutes in meetings: 180
 # Tasks
 ## Dom Potres
 - Maintain web host
