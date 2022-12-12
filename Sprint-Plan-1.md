@@ -11,5 +11,5 @@
 ## Kanta Islam
 
 ## Sanjida Sultana
--Collect data for the filter option.
--Working with sql database.
+- Collect data for the filter option.
+- Working with sql database.
