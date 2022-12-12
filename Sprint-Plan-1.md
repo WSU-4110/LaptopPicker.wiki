@@ -11,3 +11,5 @@
 ## Kanta Islam
 
 ## Sanjida Sultana
+-collect data for the filter option.
+-working with sql database.
