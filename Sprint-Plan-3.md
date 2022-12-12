@@ -12,3 +12,6 @@
 ## Kanta Islam
 
 ## Sanjida Sultana
+- working sign-up and log-in database
+- making front end for sign up and log in
+- working with design for log-in.
