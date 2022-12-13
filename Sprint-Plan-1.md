@@ -5,6 +5,10 @@
 - Create empty database
 - Lay down foundation for PHP filter
 ## Mehedi Zihad
+- Idea and Implementation
+- Web-Site Design
+- Frontend Development
+- Filtering section in frontend.
 
 ## Anika Rahman
 
