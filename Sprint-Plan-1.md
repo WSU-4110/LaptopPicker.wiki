@@ -11,6 +11,7 @@
 - Filtering section in frontend.
 
 ## Anika Rahman
+- Data collection
 
 ## Kanta Islam
 - Insert data for product page 
