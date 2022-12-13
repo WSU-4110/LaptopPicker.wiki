@@ -5,9 +5,11 @@
 - Fix data in the database
 - Implement basic filter options
 ## Mehedi Zihad
-- Develop front end section
+- Develop a header section on every page.
+- Develop a footer section on every page.
+- add logo and new design section on every page.
 - Develop some filtering options for the front end.
-- Add a search filtering option to the whole website.
+
 
 ## Anika Rahman
 
