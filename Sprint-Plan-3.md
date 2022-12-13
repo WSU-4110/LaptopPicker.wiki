@@ -10,6 +10,9 @@
 ## Anika Rahman
 
 ## Kanta Islam
+- implementation database
+- Complete contact page 
+- help to solve other design issues
 
 ## Sanjida Sultana
 - working sign-up and log-in database
