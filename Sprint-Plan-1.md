@@ -13,6 +13,9 @@
 ## Anika Rahman
 
 ## Kanta Islam
+- Insert data for product page 
+- design header footer 
+- Research for better website 
 
 ## Sanjida Sultana
 - Collect data for the filter option.
