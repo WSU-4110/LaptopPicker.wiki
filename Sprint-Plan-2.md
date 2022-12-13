@@ -14,6 +14,8 @@
 ## Anika Rahman
 
 ## Kanta Islam
+- Develop contact page 
+- Learn php & Database
 
 ## Sanjida Sultana
 - implement about us page.
