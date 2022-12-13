@@ -6,6 +6,11 @@
 - Completely finish PHP filter
 - Make code much more dynamic (JS and PHP)
 ## Mehedi Zihad
+- Develop more filters for frontend section.
+- Develop search filter for website.
+- Fix bugs.
+- Redesign the website.
+
 
 ## Anika Rahman
 
