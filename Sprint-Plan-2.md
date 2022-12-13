@@ -12,6 +12,7 @@
 
 
 ## Anika Rahman
+- Home page
 
 ## Kanta Islam
 - Develop contact page 
